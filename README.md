@@ -39,11 +39,14 @@ Verified merges only, newest first.
 
 These are submitted pull requests, not merges.
 
+- [Elsa Workflows #9358](https://github.com/elsa-workflows/elsa-core/pull/9358) — skip the identity bootstrap error when configuration users can already sign in (fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621))
+- [Elsa Workflows #9356](https://github.com/elsa-workflows/elsa-core/pull/9356) — register one Dapper DateTimeOffset handler for every provider (fixes [#8546](https://github.com/elsa-workflows/elsa-core/issues/8546))
+- [Orchard Core #20383](https://github.com/OrchardCMS/OrchardCore/pull/20383) — log a warning when a recipe step has no handler (fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190))
+- [Elsa Workflows #9321](https://github.com/elsa-workflows/elsa-core/pull/9321) — `InputUIHints.Password` so secret activity inputs are masked in Studio (fixes [#2836](https://github.com/elsa-workflows/elsa-core/issues/2836))
 - [Avalonia #22770](https://github.com/AvaloniaUI/Avalonia/pull/22770) — `{x:Static}` resolution of internal members (depends on [XamlX #149](https://github.com/kekekeks/XamlX/pull/149))
 - [PowerToys #52036](https://github.com/microsoft/PowerToys/pull/52036) — Peek remembers media volume and mute (still a draft)
 - [ASP.NET Core #69790](https://github.com/dotnet/aspnetcore/pull/69790) — `{URL}` server variable in IIS URL Rewrite
 - [ASP.NET Core #69911](https://github.com/dotnet/aspnetcore/pull/69911) — remove unreachable certificate null check in Kestrel HTTPS middleware
-- [MudBlazor #14032](https://github.com/MudBlazor/MudBlazor/pull/14032) — show custom `RowsPerPage` values in `MudDataGridPager` (code approved; waiting on a local non-AI video)
 - [MudBlazor #14027](https://github.com/MudBlazor/MudBlazor/pull/14027) — accessible disclosure semantics for `MudExpansionPanel` (on hold)
 - [Meilisearch .NET #771](https://github.com/meilisearch/meilisearch-dotnet/pull/771) — federated faceting options
 - [Meilisearch .NET #770](https://github.com/meilisearch/meilisearch-dotnet/pull/770) — inline dynamic search rule preview
