@@ -39,6 +39,9 @@ Verified merges only, newest first.
 
 These are submitted pull requests, not merges.
 
+- [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
+- [Orchard Core #20394](https://github.com/OrchardCMS/OrchardCore/pull/20394) — log a warning when a recipe names a feature or theme that does not exist (fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191))
+- [Elsa Workflows #9359](https://github.com/elsa-workflows/elsa-core/pull/9359) — resume each waiting bulk dispatch by its activity instance (fixes [#8835](https://github.com/elsa-workflows/elsa-core/issues/8835))
 - [Elsa Workflows #9358](https://github.com/elsa-workflows/elsa-core/pull/9358) — skip the identity bootstrap error when configuration users can already sign in (fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621))
 - [Elsa Workflows #9356](https://github.com/elsa-workflows/elsa-core/pull/9356) — register one Dapper DateTimeOffset handler for every provider (fixes [#8546](https://github.com/elsa-workflows/elsa-core/issues/8546))
 - [Orchard Core #20383](https://github.com/OrchardCMS/OrchardCore/pull/20383) — log a warning when a recipe step has no handler (fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190))
