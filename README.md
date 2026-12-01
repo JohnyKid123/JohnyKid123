@@ -39,6 +39,8 @@ Verified merges only, newest first.
 
 These are submitted pull requests, not merges.
 
+- [Elsa Workflows #9362](https://github.com/elsa-workflows/elsa-core/pull/9362) — bind the definition cache change token before the store read so a publish during a cache miss can't leave a stale definition cached (fixes [#8791](https://github.com/elsa-workflows/elsa-core/issues/8791))
+- [Elsa Workflows #9361](https://github.com/elsa-workflows/elsa-core/pull/9361) — finish HttpEndpoint instances rejected for invalid JSON or oversized payloads instead of leaving them suspended (fixes [#8755](https://github.com/elsa-workflows/elsa-core/issues/8755))
 - [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
 - [Orchard Core #20394](https://github.com/OrchardCMS/OrchardCore/pull/20394) — log a warning when a recipe names a feature or theme that does not exist (fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191))
 - [Elsa Workflows #9359](https://github.com/elsa-workflows/elsa-core/pull/9359) — resume each waiting bulk dispatch by its activity instance (fixes [#8835](https://github.com/elsa-workflows/elsa-core/issues/8835))
