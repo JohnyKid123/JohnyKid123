@@ -17,6 +17,7 @@
 Verified merges only, newest first.
 
 ### Elsa Workflows
+- **[Resume each waiting bulk dispatch by its activity instance (PR #9359)](https://github.com/elsa-workflows/elsa-core/pull/9359)** — two `BulkDispatchWorkflows` activities in one parent no longer share a resume key. Fixes [#8835](https://github.com/elsa-workflows/elsa-core/issues/8835). Merged 3 December 2026.
 - **[feat(studio): show log persistence mode in the workflow instance viewer (PR #9119)](https://github.com/elsa-workflows/elsa-core/pull/9119)** — showed the workflow log persistence mode in the instance viewer. Fixes [#5271](https://github.com/elsa-workflows/elsa-core/issues/5271). Merged 2 November 2026.
 - **[Add MultipartFormDataHttpContentFactory for form content (PR #9118)](https://github.com/elsa-workflows/elsa-core/pull/9118)** — added `multipart/form-data` support in HTTP workflows. Fixes [#75](https://github.com/elsa-workflows/elsa-core/issues/75). Merged 31 October 2026.
 - **[Persist Cancelling before cancellation dispatch (PR #9115)](https://github.com/elsa-workflows/elsa-core/pull/9115)** — persisted a `Cancelling` sub-status before cancellation is dispatched, across Memory, EF Core, Dapper, MongoDB and Elasticsearch. Fixes [#5187](https://github.com/elsa-workflows/elsa-core/issues/5187). Merged 30 October 2026.
@@ -43,7 +44,6 @@ These are submitted pull requests, not merges.
 - [Elsa Workflows #9361](https://github.com/elsa-workflows/elsa-core/pull/9361) — finish HttpEndpoint instances rejected for invalid JSON or oversized payloads instead of leaving them suspended (fixes [#8755](https://github.com/elsa-workflows/elsa-core/issues/8755))
 - [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
 - [Orchard Core #20394](https://github.com/OrchardCMS/OrchardCore/pull/20394) — log a warning when a recipe names a feature or theme that does not exist (fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191))
-- [Elsa Workflows #9359](https://github.com/elsa-workflows/elsa-core/pull/9359) — resume each waiting bulk dispatch by its activity instance (fixes [#8835](https://github.com/elsa-workflows/elsa-core/issues/8835))
 - [Elsa Workflows #9358](https://github.com/elsa-workflows/elsa-core/pull/9358) — skip the identity bootstrap error when configuration users can already sign in (fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621))
 - [Elsa Workflows #9356](https://github.com/elsa-workflows/elsa-core/pull/9356) — register one Dapper DateTimeOffset handler for every provider (fixes [#8546](https://github.com/elsa-workflows/elsa-core/issues/8546))
 - [Orchard Core #20383](https://github.com/OrchardCMS/OrchardCore/pull/20383) — log a warning when a recipe step has no handler (fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190))
