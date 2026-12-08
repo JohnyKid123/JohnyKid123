@@ -17,6 +17,10 @@
 Verified merges only, newest first.
 
 ### Elsa Workflows
+- **[Add a password input UI hint for the designer (PR #9321)](https://github.com/elsa-workflows/elsa-core/pull/9321)** — activity inputs can use `InputUIHints.Password` so Studio masks the literal value. Fixes [#2836](https://github.com/elsa-workflows/elsa-core/issues/2836). Merged 5 December 2026.
+- **[Stop a named tenant from re-homing a tenant-agnostic EF key (PR #9373)](https://github.com/elsa-workflows/elsa-core/pull/9373)** — a named tenant can no longer move a tenant-agnostic EF Core key-value row onto itself. Fixes [#8440](https://github.com/elsa-workflows/elsa-core/issues/8440). Merged 4 December 2026.
+- **[Finish HttpEndpoint instances rejected for invalid payloads (PR #9361)](https://github.com/elsa-workflows/elsa-core/pull/9361)** — HttpEndpoint instances rejected for invalid JSON or oversized payloads now finish instead of staying suspended. Fixes [#8755](https://github.com/elsa-workflows/elsa-core/issues/8755). Merged 4 December 2026.
+- **[Bind the definition cache token before the store read (PR #9362)](https://github.com/elsa-workflows/elsa-core/pull/9362)** — the definition cache change token is taken before the store read, so a publish during a cache miss cannot leave a stale definition cached. Fixes [#8791](https://github.com/elsa-workflows/elsa-core/issues/8791). Merged 4 December 2026.
 - **[Resume each waiting bulk dispatch by its activity instance (PR #9359)](https://github.com/elsa-workflows/elsa-core/pull/9359)** — two `BulkDispatchWorkflows` activities in one parent no longer share a resume key. Fixes [#8835](https://github.com/elsa-workflows/elsa-core/issues/8835). Merged 3 December 2026.
 - **[feat(studio): show log persistence mode in the workflow instance viewer (PR #9119)](https://github.com/elsa-workflows/elsa-core/pull/9119)** — showed the workflow log persistence mode in the instance viewer. Fixes [#5271](https://github.com/elsa-workflows/elsa-core/issues/5271). Merged 2 November 2026.
 - **[Add MultipartFormDataHttpContentFactory for form content (PR #9118)](https://github.com/elsa-workflows/elsa-core/pull/9118)** — added `multipart/form-data` support in HTTP workflows. Fixes [#75](https://github.com/elsa-workflows/elsa-core/issues/75). Merged 31 October 2026.
@@ -40,14 +44,11 @@ Verified merges only, newest first.
 
 These are submitted pull requests, not merges.
 
-- [Elsa Workflows #9362](https://github.com/elsa-workflows/elsa-core/pull/9362) — bind the definition cache change token before the store read so a publish during a cache miss can't leave a stale definition cached (fixes [#8791](https://github.com/elsa-workflows/elsa-core/issues/8791))
-- [Elsa Workflows #9361](https://github.com/elsa-workflows/elsa-core/pull/9361) — finish HttpEndpoint instances rejected for invalid JSON or oversized payloads instead of leaving them suspended (fixes [#8755](https://github.com/elsa-workflows/elsa-core/issues/8755))
 - [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
 - [Orchard Core #20394](https://github.com/OrchardCMS/OrchardCore/pull/20394) — log a warning when a recipe names a feature or theme that does not exist (fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191))
 - [Elsa Workflows #9358](https://github.com/elsa-workflows/elsa-core/pull/9358) — skip the identity bootstrap error when configuration users can already sign in (fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621))
 - [Elsa Workflows #9356](https://github.com/elsa-workflows/elsa-core/pull/9356) — register one Dapper DateTimeOffset handler for every provider (fixes [#8546](https://github.com/elsa-workflows/elsa-core/issues/8546))
 - [Orchard Core #20383](https://github.com/OrchardCMS/OrchardCore/pull/20383) — log a warning when a recipe step has no handler (fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190))
-- [Elsa Workflows #9321](https://github.com/elsa-workflows/elsa-core/pull/9321) — `InputUIHints.Password` so secret activity inputs are masked in Studio (fixes [#2836](https://github.com/elsa-workflows/elsa-core/issues/2836))
 - [Avalonia #22770](https://github.com/AvaloniaUI/Avalonia/pull/22770) — `{x:Static}` resolution of internal members (depends on [XamlX #149](https://github.com/kekekeks/XamlX/pull/149))
 - [PowerToys #52036](https://github.com/microsoft/PowerToys/pull/52036) — Peek remembers media volume and mute (still a draft)
 - [ASP.NET Core #69790](https://github.com/dotnet/aspnetcore/pull/69790) — `{URL}` server variable in IIS URL Rewrite
