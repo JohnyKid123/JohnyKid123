@@ -17,6 +17,8 @@
 Verified merges only, newest first.
 
 ### Elsa Workflows
+- **[Restore ExpandoObject[] variables after resume (PR #9426)](https://github.com/elsa-workflows/elsa-core/pull/9426)** — `ExpandoObject[]` workflow variables are restored after resume instead of becoming null. Fixes [#8633](https://github.com/elsa-workflows/elsa-core/issues/8633). Merged 8 December 2026.
+- **[Delete bookmark queue and dead-letter rows when instances are deleted (PR #9427)](https://github.com/elsa-workflows/elsa-core/pull/9427)** — deleting a workflow instance also removes its bookmark queue and dead-letter rows. Fixes [#8191](https://github.com/elsa-workflows/elsa-core/issues/8191). Merged 8 December 2026.
 - **[Add a password input UI hint for the designer (PR #9321)](https://github.com/elsa-workflows/elsa-core/pull/9321)** — activity inputs can use `InputUIHints.Password` so Studio masks the literal value. Fixes [#2836](https://github.com/elsa-workflows/elsa-core/issues/2836). Merged 5 December 2026.
 - **[Stop a named tenant from re-homing a tenant-agnostic EF key (PR #9373)](https://github.com/elsa-workflows/elsa-core/pull/9373)** — a named tenant can no longer move a tenant-agnostic EF Core key-value row onto itself. Fixes [#8440](https://github.com/elsa-workflows/elsa-core/issues/8440). Merged 4 December 2026.
 - **[Finish HttpEndpoint instances rejected for invalid payloads (PR #9361)](https://github.com/elsa-workflows/elsa-core/pull/9361)** — HttpEndpoint instances rejected for invalid JSON or oversized payloads now finish instead of staying suspended. Fixes [#8755](https://github.com/elsa-workflows/elsa-core/issues/8755). Merged 4 December 2026.
@@ -44,10 +46,12 @@ Verified merges only, newest first.
 
 These are submitted pull requests, not merges.
 
+- [Elsa Workflows #9433](https://github.com/elsa-workflows/elsa-core/pull/9433) — assert `OperationCanceledException` in `CallerTokenCancelLeavesLastCommittedState` (fixes [#9418](https://github.com/elsa-workflows/elsa-core/issues/9418))
+- [Elsa Workflows #9432](https://github.com/elsa-workflows/elsa-core/pull/9432) — send dispatch notifications from `MassTransitWorkflowDispatcher` (fixes [#8812](https://github.com/elsa-workflows/elsa-core/issues/8812))
+- [Elsa Workflows #9431](https://github.com/elsa-workflows/elsa-core/pull/9431) — include `CompletedBy` in the EF UserTasks History scope (fixes [#8174](https://github.com/elsa-workflows/elsa-core/issues/8174))
+- [Elsa Workflows #9430](https://github.com/elsa-workflows/elsa-core/pull/9430) — return activity id and code on workflow publication errors (fixes [#9068](https://github.com/elsa-workflows/elsa-core/issues/9068))
 - [Elsa Workflows #9429](https://github.com/elsa-workflows/elsa-core/pull/9429) — add `GET /identity/roles/{id}` with tenant isolation (fixes [#8594](https://github.com/elsa-workflows/elsa-core/issues/8594))
 - [Elsa Workflows #9428](https://github.com/elsa-workflows/elsa-core/pull/9428) — make EF Core user-task safe search case-insensitive (fixes [#8175](https://github.com/elsa-workflows/elsa-core/issues/8175))
-- [Elsa Workflows #9427](https://github.com/elsa-workflows/elsa-core/pull/9427) — delete bookmark queue and dead-letter rows when workflow instances are deleted (fixes [#8191](https://github.com/elsa-workflows/elsa-core/issues/8191))
-- [Elsa Workflows #9426](https://github.com/elsa-workflows/elsa-core/pull/9426) — restore `ExpandoObject[]` workflow variables after resume (fixes [#8633](https://github.com/elsa-workflows/elsa-core/issues/8633))
 - [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
 - [Orchard Core #20394](https://github.com/OrchardCMS/OrchardCore/pull/20394) — log a warning when a recipe names a feature or theme that does not exist (fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191))
 - [Elsa Workflows #9358](https://github.com/elsa-workflows/elsa-core/pull/9358) — skip the identity bootstrap error when configuration users can already sign in (fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621))
