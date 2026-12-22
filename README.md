@@ -77,6 +77,7 @@ These are submitted pull requests, not merges.
 
 ## 💻 Projects
 
+- **[HookRelay](https://github.com/JohnyKid123/HookRelay)** — reliable webhook and transactional outbox delivery engine in .NET 10 / ASP.NET Core / EF Core with HMAC-SHA256 signing, exponential backoff retries, per-endpoint circuit breaker, Dead-Letter Queue replay, Docker Compose, GitHub Actions CI, and 48 automated unit & integration tests.
 - **[VacationManager](https://github.com/JohnyKid123/VacationManagerMain)** — ASP.NET Core / Blazor vacation management app with Entity Framework and SQL. I also merged [PR #1](https://github.com/JohnyKid123/VacationManagerMain/pull/1) to make the project easier to build, test and review.
 - **[Dish Discovery](https://github.com/Food-Discovery/Food_Discovery)** — recipe catalog web app (C# / ASP.NET Core), a group project for IT Career.
 - **[Blazor AI ChatBot](https://github.com/JohnyKid123/Blazor-AI-ChatBot)** — Blazor chatbot; I merged a change that removed exposed API credentials from tracked files ([PR #1](https://github.com/JohnyKid123/Blazor-AI-ChatBot/pull/1)).
