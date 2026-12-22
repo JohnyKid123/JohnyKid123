@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=johnykid123&label=Profile%20views&color=2acadf&style=plastic" alt="johnykid123" /> </p>
 
-- 🔭 Open-source .NET contributor, with merged PRs in Elsa Workflows, MudBlazor and Orchard Core
+- 🔭 Open-source .NET contributor, with 27 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten and Humanizer
 - 🌱 Building and reviewing C# / ASP.NET Core applications
 - 📫 Email: **alexvenmil@gmail.com**
 - 🔗 LinkedIn: [alex-venkov-80306a25b](https://www.linkedin.com/in/alex-venkov-80306a25b)
@@ -17,6 +17,7 @@
 Verified merges only, newest first.
 
 ### Elsa Workflows
+- **[fix(identity): skip the bootstrap error when configuration users can sign in (PR #9358)](https://github.com/elsa-workflows/elsa-core/pull/9358)** — the identity bootstrap error is skipped when configuration users can already sign in. Fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621). Merged 18 December 2026.
 - **[Restore ExpandoObject[] variables after resume (PR #9426)](https://github.com/elsa-workflows/elsa-core/pull/9426)** — `ExpandoObject[]` workflow variables are restored after resume instead of becoming null. Fixes [#8633](https://github.com/elsa-workflows/elsa-core/issues/8633). Merged 8 December 2026.
 - **[Delete bookmark queue and dead-letter rows when instances are deleted (PR #9427)](https://github.com/elsa-workflows/elsa-core/pull/9427)** — deleting a workflow instance also removes its bookmark queue and dead-letter rows. Fixes [#8191](https://github.com/elsa-workflows/elsa-core/issues/8191). Merged 8 December 2026.
 - **[Add a password input UI hint for the designer (PR #9321)](https://github.com/elsa-workflows/elsa-core/pull/9321)** — activity inputs can use `InputUIHints.Password` so Studio masks the literal value. Fixes [#2836](https://github.com/elsa-workflows/elsa-core/issues/2836). Merged 5 December 2026.
@@ -40,7 +41,19 @@ Verified merges only, newest first.
 - **[MudTablePager / MudDataGridPager: accessible names for rows-per-page controls (PR #14011)](https://github.com/MudBlazor/MudBlazor/pull/14011)** — merged 13 October 2026.
 
 ### Orchard Core
+- **[Log a warning when no handler processes a recipe step (PR #20383)](https://github.com/OrchardCMS/OrchardCore/pull/20383)** — logs a warning when a recipe step has no handler. Fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190). Merged 22 December 2026.
+- **[Log a warning when a recipe names a feature or theme that does not exist (PR #20394)](https://github.com/OrchardCMS/OrchardCore/pull/20394)** — logs a warning when a recipe names a feature or theme that does not exist. Fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191). Merged 18 December 2026.
 - **[Content Edit: breadcrumb back to the listable type list (PR #20153)](https://github.com/OrchardCMS/OrchardCore/pull/20153)** — added a breadcrumb link back to the filtered content list (or a local `returnUrl`). Fixes [#6666](https://github.com/OrchardCMS/OrchardCore/issues/6666). Merged 29 October 2026.
+
+### Wolverine
+- **[GH-6870: order a try/finally middleware stop and emit the check once (PR #6876)](https://github.com/JasperFx/wolverine/pull/6876)** — closes [#6870](https://github.com/JasperFx/wolverine/issues/6870). Merged 22 December 2026.
+- **[GH-6867: treat partitioned expansion copies as in flight (PR #6877)](https://github.com/JasperFx/wolverine/pull/6877)** — closes [#6867](https://github.com/JasperFx/wolverine/issues/6867). Merged 22 December 2026.
+
+### Marten
+- **[Assert a document's expected version at commit without updating it (PR #6379)](https://github.com/JasperFx/marten/pull/6379)** — fixes [#6093](https://github.com/JasperFx/marten/issues/6093). Merged 22 December 2026.
+
+### Humanizer
+- **[Localize single-unit TimeSpan.Humanize(toWords: true) phrases (PR #2047)](https://github.com/Humanizr/Humanizer/pull/2047)** — fixes [#2005](https://github.com/Humanizr/Humanizer/issues/2005). Merged 22 December 2026.
 
 ## 📬 Submitted, still open
 
@@ -53,15 +66,11 @@ These are submitted pull requests, not merges.
 - [Elsa Workflows #9429](https://github.com/elsa-workflows/elsa-core/pull/9429) — add `GET /identity/roles/{id}` with tenant isolation (fixes [#8594](https://github.com/elsa-workflows/elsa-core/issues/8594))
 - [Elsa Workflows #9428](https://github.com/elsa-workflows/elsa-core/pull/9428) — make EF Core user-task safe search case-insensitive (fixes [#8175](https://github.com/elsa-workflows/elsa-core/issues/8175))
 - [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
-- [Orchard Core #20394](https://github.com/OrchardCMS/OrchardCore/pull/20394) — log a warning when a recipe names a feature or theme that does not exist (fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191))
-- [Elsa Workflows #9358](https://github.com/elsa-workflows/elsa-core/pull/9358) — skip the identity bootstrap error when configuration users can already sign in (fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621))
 - [Elsa Workflows #9356](https://github.com/elsa-workflows/elsa-core/pull/9356) — register one Dapper DateTimeOffset handler for every provider (fixes [#8546](https://github.com/elsa-workflows/elsa-core/issues/8546))
-- [Orchard Core #20383](https://github.com/OrchardCMS/OrchardCore/pull/20383) — log a warning when a recipe step has no handler (fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190))
 - [Avalonia #22770](https://github.com/AvaloniaUI/Avalonia/pull/22770) — `{x:Static}` resolution of internal members (depends on [XamlX #149](https://github.com/kekekeks/XamlX/pull/149))
 - [PowerToys #52036](https://github.com/microsoft/PowerToys/pull/52036) — Peek remembers media volume and mute (still a draft)
 - [ASP.NET Core #69790](https://github.com/dotnet/aspnetcore/pull/69790) — `{URL}` server variable in IIS URL Rewrite
 - [ASP.NET Core #69911](https://github.com/dotnet/aspnetcore/pull/69911) — remove unreachable certificate null check in Kestrel HTTPS middleware
-- [MudBlazor #14027](https://github.com/MudBlazor/MudBlazor/pull/14027) — accessible disclosure semantics for `MudExpansionPanel` (on hold)
 - [Meilisearch .NET #771](https://github.com/meilisearch/meilisearch-dotnet/pull/771) — federated faceting options
 - [Meilisearch .NET #770](https://github.com/meilisearch/meilisearch-dotnet/pull/770) — inline dynamic search rule preview
 - [hackforla/VRMS #2239](https://github.com/hackforla/VRMS/pull/2239) — Cypress CommonJS config under an ESM root
