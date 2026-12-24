@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=johnykid123&label=Profile%20views&color=2acadf&style=plastic" alt="johnykid123" /> </p>
 
-- 🔭 Open-source .NET contributor, with 31 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx and Humanizer
+- 🔭 Open-source .NET contributor, with 32 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx and Humanizer
 - 🌱 Building and reviewing C# / ASP.NET Core applications
 - 📫 Email: **alexvenmil@gmail.com**
 - 🔗 LinkedIn: [alex-venkov-80306a25b](https://www.linkedin.com/in/alex-venkov-80306a25b)
@@ -51,6 +51,7 @@ Verified merges only, newest first.
 - **[GH-6867: treat partitioned expansion copies as in flight (PR #6877)](https://github.com/JasperFx/wolverine/pull/6877)** — closes [#6867](https://github.com/JasperFx/wolverine/issues/6867). Merged 22 December 2026.
 
 ### Marten
+- **[Filter MetadataForAsync by tenant on conjoined tables (PR #6425)](https://github.com/JasperFx/marten/pull/6425)** — fixes [#6417](https://github.com/JasperFx/marten/issues/6417). Merged 23 December 2026.
 - **[GH-6409: purge high water skip retention on the first owner poll (PR #6410)](https://github.com/JasperFx/marten/pull/6410)** — fixes [#6409](https://github.com/JasperFx/marten/issues/6409). Merged 22 December 2026.
 - **[Assert a document's expected version at commit without updating it (PR #6379)](https://github.com/JasperFx/marten/pull/6379)** — fixes [#6093](https://github.com/JasperFx/marten/issues/6093). Merged 22 December 2026.
 
