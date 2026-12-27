@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=johnykid123&label=Profile%20views&color=2acadf&style=plastic" alt="johnykid123" /> </p>
 
-- 🔭 Open-source .NET contributor, with 32 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx and Humanizer
+- 🔭 Open-source .NET contributor, with 36 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx, Humanizer, Spectre.Console and Testcontainers
 - 🌱 Building and reviewing C# / ASP.NET Core applications
 - 📫 Email: **alexvenmil@gmail.com**
 - 🔗 LinkedIn: [alex-venkov-80306a25b](https://www.linkedin.com/in/alex-venkov-80306a25b)
@@ -41,6 +41,7 @@ Verified merges only, newest first.
 - **[MudTablePager / MudDataGridPager: accessible names for rows-per-page controls (PR #14011)](https://github.com/MudBlazor/MudBlazor/pull/14011)** — merged 13 October 2026.
 
 ### Orchard Core
+- **[Fix pruning of expired managed OpenId certificates (PR #20513)](https://github.com/OrchardCMS/OrchardCore/pull/20513)** — fixes [#20064](https://github.com/OrchardCMS/OrchardCore/issues/20064). Merged 26 December 2026.
 - **[Log a warning when no handler processes a recipe step (PR #20383)](https://github.com/OrchardCMS/OrchardCore/pull/20383)** — logs a warning when a recipe step has no handler. Fixes [#20190](https://github.com/OrchardCMS/OrchardCore/issues/20190). Merged 22 December 2026.
 - **[Log a warning when a recipe names a feature or theme that does not exist (PR #20394)](https://github.com/OrchardCMS/OrchardCore/pull/20394)** — logs a warning when a recipe names a feature or theme that does not exist. Fixes [#20191](https://github.com/OrchardCMS/OrchardCore/issues/20191). Merged 18 December 2026.
 - **[Content Edit: breadcrumb back to the listable type list (PR #20153)](https://github.com/OrchardCMS/OrchardCore/pull/20153)** — added a breadcrumb link back to the filtered content list (or a local `returnUrl`). Fixes [#6666](https://github.com/OrchardCMS/OrchardCore/issues/6666). Merged 29 October 2026.
@@ -61,6 +62,13 @@ Verified merges only, newest first.
 
 ### Humanizer
 - **[Localize single-unit TimeSpan.Humanize(toWords: true) phrases (PR #2047)](https://github.com/Humanizr/Humanizer/pull/2047)** — fixes [#2005](https://github.com/Humanizr/Humanizer/issues/2005). Merged 22 December 2026.
+
+### Spectre.Console
+- **[Fix TaskCanceledException when the spinner loop exits normally (PR #2288)](https://github.com/spectreconsole/spectre.console/pull/2288)** — fixes [#1814](https://github.com/spectreconsole/spectre.console/issues/1814). Merged 26 December 2026.
+- **[Fix leftover live-frame characters when MarkupLine wraps (PR #2286)](https://github.com/spectreconsole/spectre.console/pull/2286)** — fixes [#1146](https://github.com/spectreconsole/spectre.console/issues/1146). Merged 26 December 2026.
+
+### Testcontainers
+- **[perf: Enumerate Docker build context files lazily (PR #1855)](https://github.com/testcontainers/testcontainers-dotnet/pull/1855)** — fixes [#1850](https://github.com/testcontainers/testcontainers-dotnet/issues/1850). Merged 26 December 2026.
 
 ## 📬 Submitted, still open
 
