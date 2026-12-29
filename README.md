@@ -8,6 +8,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=johnykid123&label=Profile%20views&color=2acadf&style=plastic" alt="johnykid123" /> </p>
 
 - 🔭 Open-source .NET contributor, with 36 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx, Humanizer, Spectre.Console and Testcontainers
+- 🔄 16 more PRs open for review in Npgsql, Shouldly, protobuf-net, linq2db, NLog, TUnit, CAP and others
 - 🌱 Building and reviewing C# / ASP.NET Core applications
 - 📫 Email: **alexvenmil@gmail.com**
 - 🔗 LinkedIn: [alex-venkov-80306a25b](https://www.linkedin.com/in/alex-venkov-80306a25b)
@@ -69,6 +70,48 @@ Verified merges only, newest first.
 
 ### Testcontainers
 - **[perf: Enumerate Docker build context files lazily (PR #1855)](https://github.com/testcontainers/testcontainers-dotnet/pull/1855)** — fixes [#1850](https://github.com/testcontainers/testcontainers-dotnet/issues/1850). Merged 26 December 2026.
+
+## 🔄 Open pull requests under review
+
+Submitted upstream and awaiting maintainer review, newest first.
+
+### CAP
+- **[Skip unreadable retry rows instead of failing the whole pass (PR #1830)](https://github.com/dotnetcore/CAP/pull/1830)** — an unreadable stored message is marked as failed without stopping retries for the remaining messages. Fixes [#1827](https://github.com/dotnetcore/CAP/issues/1827). Opened 29 December 2026.
+
+### NCalc
+- **[Add Line and Column to NCalcParserException (PR #673)](https://github.com/ncalc/ncalc/pull/673)** — `NCalcParserException` exposes the line and column of a parse error. Fixes [#666](https://github.com/ncalc/ncalc/issues/666). Opened 29 December 2026.
+
+### AsmResolver
+- **[Fix MSF free block map placement for large PDB files (PR #827)](https://github.com/Washi1337/AsmResolver/pull/827)** — writing large PDB files places free-block maps correctly and no longer overwrites stream data. Fixes [#821](https://github.com/Washi1337/AsmResolver/issues/821). Opened 29 December 2026.
+
+### NLog
+- **[ScopeProperty - Return raw values for simple immutable types (PR #6429)](https://github.com/NLog/NLog/pull/6429)** — `${scopeproperty}` preserves the original types of simple values such as integers, GUIDs and decimals. Resolves [#6428](https://github.com/NLog/NLog/issues/6428). Opened 29 December 2026.
+
+### TUnit
+- **[fix(core): fail array conversion when a nested collection is not a scalar element (PR #8304)](https://github.com/thomhurst/TUnit/pull/8304)** — converting a test argument to an array now fails when it contains a nested collection, instead of silently dropping data. Fixes [#8268](https://github.com/thomhurst/TUnit/issues/8268). Opened 29 December 2026.
+
+### linq2db
+- **[Fix concat of nullable computed integers under Distinct (#6905) (PR #6916)](https://github.com/linq2db/linq2db/pull/6916)** — concatenating strings with nullable computed integers now works under `Distinct()` on PostgreSQL and DuckDB. Fixes [#6905](https://github.com/linq2db/linq2db/issues/6905). Opened 29 December 2026.
+- **[DuckDB: convert numeric parameters for Single and Double columns (PR #6915)](https://github.com/linq2db/linq2db/pull/6915)** — DuckDB queries convert numeric parameters to match `Single` and `Double` columns instead of throwing. Fixes [#6908](https://github.com/linq2db/linq2db/issues/6908). Opened 29 December 2026.
+
+### Npgsql EF Core
+- **[Fix ExecuteUpdate setting a JSON property to null (PR #4217)](https://github.com/npgsql/efcore.pg/pull/4217)** — `ExecuteUpdate` can now set a scalar property inside a JSON column to null without a PostgreSQL type error. Fixes [#4209](https://github.com/npgsql/efcore.pg/issues/4209). Opened 29 December 2026.
+- **[Fix compiled model generation for default JsonElement sentinel (PR #4216)](https://github.com/npgsql/efcore.pg/pull/4216)** — compiled models with a required `JsonElement` property no longer fail to load because of its default value. Fixes [#4213](https://github.com/npgsql/efcore.pg/issues/4213). Opened 29 December 2026.
+- **[Fix Instant.InZone().ToInstant() translation (PR #4215)](https://github.com/npgsql/efcore.pg/pull/4215)** — queries using `Instant.InZone().ToInstant()` now keep the original instant regardless of the database time zone. Fixes [#4146](https://github.com/npgsql/efcore.pg/issues/4146). Opened 29 December 2026.
+
+### protobuf-net
+- **[Drop ContractType from SerializerCache.Get's contract type (PR #1447)](https://github.com/protobuf-net/protobuf-net/pull/1447)** — hand-written serializers no longer force the trimmer to keep every member of the contract type. Fixes [#1372](https://github.com/protobuf-net/protobuf-net/issues/1372). Opened 29 December 2026.
+- **[Drop nested-type flags from DynamicAccess.ContractType (PR #1446)](https://github.com/protobuf-net/protobuf-net/pull/1446)** — native AOT builds no longer preserve unnecessary nested-type members or warn about nested enums. Fixes [#1381](https://github.com/protobuf-net/protobuf-net/issues/1381). Opened 29 December 2026.
+
+### Nino
+- **[fix(core): write rank 2 to 4 arrays with non-zero lower bounds (PR #632)](https://github.com/JasonXuDeveloper/Nino/pull/632)** — two-, three- and four-dimensional arrays that do not start at index zero can now be serialized. Fixes [#614](https://github.com/JasonXuDeveloper/Nino/issues/614). Opened 29 December 2026.
+
+### Shouldly
+- **[Escape control characters in failure messages without a stray semicolon (PR #1583)](https://github.com/shouldly/shouldly/pull/1583)** — string assertion failures show control characters as readable escape sequences without an extra semicolon. Fixes [#1551](https://github.com/shouldly/shouldly/issues/1551). Opened 29 December 2026.
+
+### redis-py
+- **[fix: restore RESP2 FT.INFO shape on the default client (PR #4809)](https://github.com/redis/redis-py/pull/4809)** — `ft().info()` on the default client returns the documented RESP2-compatible structure. Fixes [#4806](https://github.com/redis/redis-py/issues/4806). Opened 22 December 2026.
+- **[fix: return cluster pipelines from asyncio json() and ts() (PR #4808)](https://github.com/redis/redis-py/pull/4808)** — the asyncio Redis Cluster client can create pipelines for JSON and time series commands. Fixes [#4807](https://github.com/redis/redis-py/issues/4807). Opened 22 December 2026.
 
 ## 📬 Submitted, still open
 
