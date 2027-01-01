@@ -7,8 +7,8 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=johnykid123&label=Profile%20views&color=2acadf&style=plastic" alt="johnykid123" /> </p>
 
-- 🔭 Open-source .NET contributor, with 36 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx, Humanizer, Spectre.Console and Testcontainers
-- 🔄 16 more PRs open for review in Npgsql, Shouldly, protobuf-net, linq2db, NLog, TUnit, CAP and others
+- 🔭 Open-source .NET contributor, with 45 merged PRs across Elsa Workflows, MudBlazor, Orchard Core, Wolverine, Marten, JasperFx, Humanizer, Spectre.Console, Testcontainers, Markdig, Akka.NET, TUnit, Shouldly and Nino
+- 🔄 13 more PRs open for review in Npgsql, protobuf-net, linq2db, NLog, CAP and others
 - 🌱 Building and reviewing C# / ASP.NET Core applications
 - 📫 Email: **alexvenmil@gmail.com**
 - 🔗 LinkedIn: [alex-venkov-80306a25b](https://www.linkedin.com/in/alex-venkov-80306a25b)
@@ -18,6 +18,10 @@
 Verified merges only, newest first.
 
 ### Elsa Workflows
+- **[feat(identity): add GET /identity/roles/{id} (PR #9429)](https://github.com/elsa-workflows/elsa-core/pull/9429)** — `GET /identity/roles/{id}` returns a single role while enforcing tenant isolation. Fixes [#8594](https://github.com/elsa-workflows/elsa-core/issues/8594). Merged 31 December 2026.
+- **[fix(api): return activity id and code on workflow publication errors (PR #9430)](https://github.com/elsa-workflows/elsa-core/pull/9430)** — workflow publication errors include the activity id and error code. Fixes [#9068](https://github.com/elsa-workflows/elsa-core/issues/9068). Merged 31 December 2026.
+- **[fix(persistence): include CompletedBy in the EF UserTasks History scope (PR #9431)](https://github.com/elsa-workflows/elsa-core/pull/9431)** — EF Core user task history includes tasks completed by the user. Fixes [#8174](https://github.com/elsa-workflows/elsa-core/issues/8174). Merged 31 December 2026.
+- **[fix(agents): stop AgentActivityProvider forcing RunAsynchronously to true (PR #9530)](https://github.com/elsa-workflows/elsa-core/pull/9530)** — agent activities respect the configured `RunAsynchronously` value. Closes [#8798](https://github.com/elsa-workflows/elsa-core/issues/8798). Merged 27 December 2026.
 - **[fix(identity): skip the bootstrap error when configuration users can sign in (PR #9358)](https://github.com/elsa-workflows/elsa-core/pull/9358)** — the identity bootstrap error is skipped when configuration users can already sign in. Fixes [#8621](https://github.com/elsa-workflows/elsa-core/issues/8621). Merged 18 December 2026.
 - **[Restore ExpandoObject[] variables after resume (PR #9426)](https://github.com/elsa-workflows/elsa-core/pull/9426)** — `ExpandoObject[]` workflow variables are restored after resume instead of becoming null. Fixes [#8633](https://github.com/elsa-workflows/elsa-core/issues/8633). Merged 8 December 2026.
 - **[Delete bookmark queue and dead-letter rows when instances are deleted (PR #9427)](https://github.com/elsa-workflows/elsa-core/pull/9427)** — deleting a workflow instance also removes its bookmark queue and dead-letter rows. Fixes [#8191](https://github.com/elsa-workflows/elsa-core/issues/8191). Merged 8 December 2026.
@@ -71,6 +75,21 @@ Verified merges only, newest first.
 ### Testcontainers
 - **[perf: Enumerate Docker build context files lazily (PR #1855)](https://github.com/testcontainers/testcontainers-dotnet/pull/1855)** — fixes [#1850](https://github.com/testcontainers/testcontainers-dotnet/issues/1850). Merged 26 December 2026.
 
+### Markdig
+- **[Fix nested custom containers with matching fence lengths (#232) (PR #1018)](https://github.com/xoofx/markdig/pull/1018)** — nested custom containers with matching fence lengths render with the correct nesting. Fixes [#232](https://github.com/xoofx/markdig/issues/232). Merged 1 January 2027.
+
+### Akka.NET
+- **[Add regression tests for generic Serialization V2 formatters (PR #9416)](https://github.com/akkadotnet/akka.net/pull/9416)** — regression coverage checks that Serialization V2 preserves type arguments for a formatter nested in a generic type. Fixes [#8821](https://github.com/akkadotnet/akka.net/issues/8821). Merged 31 December 2026.
+
+### TUnit
+- **[fix(core): fail array conversion when a nested collection is not a scalar element (PR #8304)](https://github.com/thomhurst/TUnit/pull/8304)** — converting a test argument to an array now fails when it contains a nested collection, instead of silently dropping data. Fixes [#8268](https://github.com/thomhurst/TUnit/issues/8268). Merged 30 December 2026.
+
+### Shouldly
+- **[Escape control characters in failure messages without a stray semicolon (PR #1583)](https://github.com/shouldly/shouldly/pull/1583)** — string assertion failures show control characters as readable escape sequences without an extra semicolon. Fixes [#1551](https://github.com/shouldly/shouldly/issues/1551). Merged 30 December 2026.
+
+### Nino
+- **[fix(core): write rank 2 to 4 arrays with non-zero lower bounds (PR #632)](https://github.com/JasonXuDeveloper/Nino/pull/632)** — two-, three- and four-dimensional arrays that do not start at index zero can now be serialized. Fixes [#614](https://github.com/JasonXuDeveloper/Nino/issues/614). Merged 30 December 2026.
+
 ## 🔄 Open pull requests under review
 
 Submitted upstream and awaiting maintainer review, newest first.
@@ -87,9 +106,6 @@ Submitted upstream and awaiting maintainer review, newest first.
 ### NLog
 - **[ScopeProperty - Return raw values for simple immutable types (PR #6429)](https://github.com/NLog/NLog/pull/6429)** — `${scopeproperty}` preserves the original types of simple values such as integers, GUIDs and decimals. Resolves [#6428](https://github.com/NLog/NLog/issues/6428). Opened 29 December 2026.
 
-### TUnit
-- **[fix(core): fail array conversion when a nested collection is not a scalar element (PR #8304)](https://github.com/thomhurst/TUnit/pull/8304)** — converting a test argument to an array now fails when it contains a nested collection, instead of silently dropping data. Fixes [#8268](https://github.com/thomhurst/TUnit/issues/8268). Opened 29 December 2026.
-
 ### linq2db
 - **[Fix concat of nullable computed integers under Distinct (#6905) (PR #6916)](https://github.com/linq2db/linq2db/pull/6916)** — concatenating strings with nullable computed integers now works under `Distinct()` on PostgreSQL and DuckDB. Fixes [#6905](https://github.com/linq2db/linq2db/issues/6905). Opened 29 December 2026.
 - **[DuckDB: convert numeric parameters for Single and Double columns (PR #6915)](https://github.com/linq2db/linq2db/pull/6915)** — DuckDB queries convert numeric parameters to match `Single` and `Double` columns instead of throwing. Fixes [#6908](https://github.com/linq2db/linq2db/issues/6908). Opened 29 December 2026.
@@ -103,12 +119,6 @@ Submitted upstream and awaiting maintainer review, newest first.
 - **[Drop ContractType from SerializerCache.Get's contract type (PR #1447)](https://github.com/protobuf-net/protobuf-net/pull/1447)** — hand-written serializers no longer force the trimmer to keep every member of the contract type. Fixes [#1372](https://github.com/protobuf-net/protobuf-net/issues/1372). Opened 29 December 2026.
 - **[Drop nested-type flags from DynamicAccess.ContractType (PR #1446)](https://github.com/protobuf-net/protobuf-net/pull/1446)** — native AOT builds no longer preserve unnecessary nested-type members or warn about nested enums. Fixes [#1381](https://github.com/protobuf-net/protobuf-net/issues/1381). Opened 29 December 2026.
 
-### Nino
-- **[fix(core): write rank 2 to 4 arrays with non-zero lower bounds (PR #632)](https://github.com/JasonXuDeveloper/Nino/pull/632)** — two-, three- and four-dimensional arrays that do not start at index zero can now be serialized. Fixes [#614](https://github.com/JasonXuDeveloper/Nino/issues/614). Opened 29 December 2026.
-
-### Shouldly
-- **[Escape control characters in failure messages without a stray semicolon (PR #1583)](https://github.com/shouldly/shouldly/pull/1583)** — string assertion failures show control characters as readable escape sequences without an extra semicolon. Fixes [#1551](https://github.com/shouldly/shouldly/issues/1551). Opened 29 December 2026.
-
 ### redis-py
 - **[fix: restore RESP2 FT.INFO shape on the default client (PR #4809)](https://github.com/redis/redis-py/pull/4809)** — `ft().info()` on the default client returns the documented RESP2-compatible structure. Fixes [#4806](https://github.com/redis/redis-py/issues/4806). Opened 22 December 2026.
 - **[fix: return cluster pipelines from asyncio json() and ts() (PR #4808)](https://github.com/redis/redis-py/pull/4808)** — the asyncio Redis Cluster client can create pipelines for JSON and time series commands. Fixes [#4807](https://github.com/redis/redis-py/issues/4807). Opened 22 December 2026.
@@ -119,9 +129,6 @@ These are submitted pull requests, not merges.
 
 - [Elsa Workflows #9433](https://github.com/elsa-workflows/elsa-core/pull/9433) — assert `OperationCanceledException` in `CallerTokenCancelLeavesLastCommittedState` (fixes [#9418](https://github.com/elsa-workflows/elsa-core/issues/9418))
 - [Elsa Workflows #9432](https://github.com/elsa-workflows/elsa-core/pull/9432) — send dispatch notifications from `MassTransitWorkflowDispatcher` (fixes [#8812](https://github.com/elsa-workflows/elsa-core/issues/8812))
-- [Elsa Workflows #9431](https://github.com/elsa-workflows/elsa-core/pull/9431) — include `CompletedBy` in the EF UserTasks History scope (fixes [#8174](https://github.com/elsa-workflows/elsa-core/issues/8174))
-- [Elsa Workflows #9430](https://github.com/elsa-workflows/elsa-core/pull/9430) — return activity id and code on workflow publication errors (fixes [#9068](https://github.com/elsa-workflows/elsa-core/issues/9068))
-- [Elsa Workflows #9429](https://github.com/elsa-workflows/elsa-core/pull/9429) — add `GET /identity/roles/{id}` with tenant isolation (fixes [#8594](https://github.com/elsa-workflows/elsa-core/issues/8594))
 - [Elsa Workflows #9428](https://github.com/elsa-workflows/elsa-core/pull/9428) — make EF Core user-task safe search case-insensitive (fixes [#8175](https://github.com/elsa-workflows/elsa-core/issues/8175))
 - [Elsa Workflows #9360](https://github.com/elsa-workflows/elsa-core/pull/9360) — keep a shared `"*"` definition published when a tenant publishes its own (fixes [#9339](https://github.com/elsa-workflows/elsa-core/issues/9339))
 - [Elsa Workflows #9356](https://github.com/elsa-workflows/elsa-core/pull/9356) — register one Dapper DateTimeOffset handler for every provider (fixes [#8546](https://github.com/elsa-workflows/elsa-core/issues/8546))
